@@ -1,5 +1,5 @@
 ---
-last_commit_released: 925e929ac5d2a3852d41d5591686e4c552e8baf3
+last_commit_released: a0a04d2822df9883fd7aca7400f5d8afea45c2be
 pre_release: alpha
 name: GenPRES
 updaters:
@@ -20,6 +20,14 @@ All notable changes to GenPRES will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## 0.1.2-alpha.80 - 2026-12-19
+
+### 🐞 Bug Fixes
+
+* *(client)* Write item doses with three digits ([538f6b42](https://github.com/halcwb/GenPRES/commit/538f6b4238934a61bc9be4c8c0c1c15ed36387ba))
+
+<strong><small>[View changes on Github](https://github.com/halcwb/GenPRES/compare/925e929ac5d2a3852d41d5591686e4c552e8baf3..a0a04d2822df9883fd7aca7400f5d8afea45c2be)</small></strong>
 
 ## 0.1.2-alpha.79 - 2026-12-18
 
